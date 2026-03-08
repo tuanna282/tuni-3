@@ -1,0 +1,16 @@
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\obj\Debug\net8.0-windows7.0\Odeme_Sistemi.Form1.resources
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\obj\Debug\net8.0-windows7.0\Odeme_Sistemi.csproj.GenerateResource.cache
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\obj\Debug\net8.0-windows7.0\Odeme_Sistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\obj\Debug\net8.0-windows7.0\Odeme_Sistemi.AssemblyInfoInputs.cache
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\obj\Debug\net8.0-windows7.0\Odeme_Sistemi.AssemblyInfo.cs
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\obj\Debug\net8.0-windows7.0\Odeme_Sistemi.csproj.CoreCompileInputs.cache
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\bin\Debug\net8.0-windows7.0\Odeme_Sistemi.exe
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\bin\Debug\net8.0-windows7.0\Odeme_Sistemi.deps.json
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\bin\Debug\net8.0-windows7.0\Odeme_Sistemi.runtimeconfig.json
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\bin\Debug\net8.0-windows7.0\Odeme_Sistemi.dll
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\bin\Debug\net8.0-windows7.0\Odeme_Sistemi.pdb
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\obj\Debug\net8.0-windows7.0\Odeme_Sistemi.dll
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\obj\Debug\net8.0-windows7.0\refint\Odeme_Sistemi.dll
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\obj\Debug\net8.0-windows7.0\Odeme_Sistemi.pdb
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\obj\Debug\net8.0-windows7.0\Odeme_Sistemi.genruntimeconfig.cache
+C:\Users\musa_\Downloads\Odeme_Sistemi-v1-master\Odeme_Sistemi-v1-master\Odeme_Sistemi_v1\obj\Debug\net8.0-windows7.0\ref\Odeme_Sistemi.dll
